@@ -1,12 +1,16 @@
 ---
 title: 和 coding agent 反覆修改
 description: 先上傳自己的圖當視覺基準，再明確設定構圖，最後在 localhost 加上互動。
-appliesTo: Stitch CLI（2026-11-20）
+appliesTo: Stitch CLI（@google/stitch 0.14.0，2026-12-11）
 caveat: 要讓 Stitch 原樣嵌入你上傳的圖，做法是把它的託管網址寫進提示詞，或直接對上傳的畫面執行 stitch edit screen。
-lastVerified: 2026-11-20
+lastVerified: 2026-12-11
 sources:
   - title: Stitch Docs：Iterate with Coding Agents
     url: https://stitch.google.com/docs/cli/agent-bridge/
+  - title: "@google/stitch 0.14.0：CHANGELOG"
+    url: https://unpkg.com/@google/stitch@0.14.0/CHANGELOG.md
+  - title: "@google/stitch 0.14.0：stitch Skill（SKILL.md）"
+    url: https://unpkg.com/@google/stitch@0.14.0/skills/design/stitch/SKILL.md
 ---
 
 ## 三個步驟
@@ -129,3 +133,14 @@ stitch edit screen <screen-id> \
 | 從 CLI 產生變化版本、精準修改 | [產生與修改畫面](/cli/screens-and-variants/) |
 | 讓本機的 `DESIGN.md` 和 Stitch 專案保持同步 | [同步設計系統](/cli/design-systems/) |
 | `stitch upload screen`、`stitch edit screen`、`stitch serve` 的完整旗標 | [CLI 指令參考](/cli/reference/commands/) |
+
+## 和已發布套件的差異
+
+`@google/stitch` 0.14.0 於 2026-12-08 發布，2026-12-11 是 npm 的 `latest` 版本。它預設開啟 Canvas 專案（`stitch status --json` 的 `experiments.canvas`）。
+
+| 項目 | Stitch 文件 | `@google/stitch` 0.14.0 |
+| --- | --- | --- |
+| `stitch edit screen` | 修改上傳的畫面、加上互動 | 開啟 Canvas 時是舊做法，只用在 Canvas 之前建立的專案 |
+| 修改 Canvas 專案的畫面 | 沒有提到 | `stitch create message` 傳訊息給 Stitch agent |
+
+要在 0.14.0 照上面的步驟操作，先執行 `stitch disable canvas`；已有舊專案時，對它加上 `--project <legacy-project-id>`。

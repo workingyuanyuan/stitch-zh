@@ -1,7 +1,7 @@
 {
 	"origin": "https://app-companion-430619.appspot.com",
 	"index": "/docs/llms.txt",
-	"read": "2026-11-22",
+	"read": "2026-12-11",
 	"pages": {
 		"/docs/blueprints/dashboards.md": {
 			"sha256": "8e877c6f10e2a94c687497d7fdffec461788beefec22d7380cdcc0738a96ede6",
@@ -48,8 +48,8 @@
 			"characters": 3832
 		},
 		"/docs/cli/overview.md": {
-			"sha256": "a6c3173ad8d9697ba7b5f6a3a6e791f66154a6a1f63b7c2252e02e3e1b58f316",
-			"characters": 3897
+			"sha256": "9eac0192b3c202eedcba1ee8ceae30ae5884a1451e3b0cfe614c04d124be4dc8",
+			"characters": 5431
 		},
 		"/docs/cli/priorities-and-context.md": {
 			"sha256": "a25949d71e75a8d44d8e25314e83366a6e7b17ba7b9c7b36c8d537d68bc286f5",
@@ -250,8 +250,8 @@
 			"characters": 3577
 		},
 		"cli/overview": {
-			"sha256": "1268350c7c2b6c6193c797756322064aaeab39f1ecf948bde7ed80664cfe7895",
-			"characters": 3661
+			"sha256": "c1e952c9844f070f1bae7171655e15d68243f49c7387a3f886c409abaa72b37d",
+			"characters": 5070
 		},
 		"cli/priorities-and-context": {
 			"sha256": "7f4f178b71df90f8e5e44060984f1bce44749fb0dedba75c8c13112ebec67890",

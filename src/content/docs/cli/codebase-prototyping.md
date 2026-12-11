@@ -1,12 +1,16 @@
 ---
 title: 從程式碼庫產生原型
 description: Stitch 分析已連接的程式碼庫，提出 UX insight 與解決方案，再在畫布上產生原型。
-appliesTo: Stitch CLI（2026-11-20）
+appliesTo: Stitch CLI（@google/stitch 0.14.0，2026-12-11）
 caveat: 上傳程式碼並建立 UI 原型 loop 後，Stitch 在背景分析路由；第一次分析程式碼通常約需 15 分鐘。
-lastVerified: 2026-11-20
+lastVerified: 2026-12-11
 sources:
   - title: Stitch Docs：Codebase Prototypes
     url: https://stitch.google.com/docs/cli/codebase-prototyping/
+  - title: "@google/stitch 0.14.0：CHANGELOG"
+    url: https://unpkg.com/@google/stitch@0.14.0/CHANGELOG.md
+  - title: "@google/stitch 0.14.0：stitch Skill（SKILL.md）"
+    url: https://unpkg.com/@google/stitch@0.14.0/skills/design/stitch/SKILL.md
 ---
 
 ## 前提與流程
@@ -104,3 +108,14 @@ stitch generate screen \
 stitch serve
 stitch open screen <screen-id>
 ```
+
+## 和已發布套件的差異
+
+`@google/stitch` 0.14.0 於 2026-12-08 發布，2026-12-11 是 npm 的 `latest` 版本。它預設開啟 Canvas 專案（`stitch status --json` 的 `experiments.canvas`）。
+
+| 項目 | Stitch 文件 | `@google/stitch` 0.14.0 |
+| --- | --- | --- |
+| 在畫布上產生原型 | `stitch generate screen`，提示詞取自 `stitch get solution` | 開啟 Canvas 時 `stitch generate screen` 是舊做法，只用在 Canvas 之前建立的專案；Canvas 專案用 `stitch create message` 傳提示詞給 Stitch agent |
+| 同步 `DESIGN.md` | `stitch upload design` | Canvas 專案用 `stitch save file DESIGN.md --file ./DESIGN.md`；`stitch upload design` 仍在 |
+
+要在 0.14.0 照上面的步驟產生原型，先執行 `stitch disable canvas`，或對已連結的舊專案加上 `--project <legacy-project-id>`。

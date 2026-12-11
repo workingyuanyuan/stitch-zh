@@ -1,12 +1,16 @@
 ---
 title: 產生與修改畫面
 description: 用 Stitch CLI 建立專案、產生畫面、產生變化版本，再一次修改一處。
-appliesTo: Stitch CLI（2026-11-20）
-caveat: 每次 stitch edit screen 都把結果存成新畫面並回傳新 ID；下一次修改要用這個新 ID，才會接著最新版本改。
-lastVerified: 2026-11-20
+appliesTo: Stitch CLI（@google/stitch 0.14.0，2026-12-11）
+caveat: Stitch CLI 0.14.0 起，generate screen、generate variants 與 edit screen 只用在舊專案；新專案要先執行 stitch disable canvas。
+lastVerified: 2026-12-11
 sources:
   - title: Stitch Docs：Generate & Edit Screens
     url: https://stitch.google.com/docs/cli/screens-and-variants/
+  - title: "@google/stitch 0.14.0：CHANGELOG"
+    url: https://unpkg.com/@google/stitch@0.14.0/CHANGELOG.md
+  - title: "@google/stitch 0.14.0：stitch Skill（SKILL.md）"
+    url: https://unpkg.com/@google/stitch@0.14.0/skills/design/stitch/SKILL.md
 ---
 
 ## 流程一覽
@@ -133,3 +137,15 @@ stitch serve
 stitch download screen <screen-id> --output ./screens/revenue-overview.html
 stitch open screen <screen-id>
 ```
+
+## 和已發布套件的差異
+
+`@google/stitch` 0.14.0 於 2026-12-08 發布，2026-12-11 是 npm 的 `latest` 版本。它預設開啟 Canvas 專案（`stitch status --json` 的 `experiments.canvas`）。
+
+| 項目 | Stitch 文件 | `@google/stitch` 0.14.0 |
+| --- | --- | --- |
+| `stitch create project` | 建立專案，接著用 `stitch generate screen` 產生畫面 | 建立 Canvas 專案；Canvas 專案的畫面用 `stitch create message` 請 Stitch agent 設計 |
+| `stitch generate screen`、`stitch generate variants`、`stitch edit screen` | 產生與修改畫面的指令 | 開啟 Canvas 時是舊做法，只用在 Canvas 之前建立的專案 |
+| `stitch generate screen --new-project` | 沒有提到 | 開啟 Canvas 時回傳 `VALIDATION_ERROR`，不建立專案 |
+
+要在 0.14.0 照上面的步驟操作，先執行 `stitch disable canvas`，`stitch create project` 才會建立 Canvas 之前的畫面專案；已有舊專案時，對它加上 `--project <legacy-project-id>`。

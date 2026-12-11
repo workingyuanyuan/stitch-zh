@@ -15,11 +15,13 @@ sources:
     url: https://unpkg.com/@google/stitch@0.14.0/CHANGELOG.md
   - title: "@google/stitch 0.14.0：stitch Skill 的 canvas-projects 參考"
     url: https://unpkg.com/@google/stitch@0.14.0/skills/design/stitch/references/canvas-projects.md
+  - title: "@google/stitch 0.14.0：stitch Skill（SKILL.md）"
+    url: https://unpkg.com/@google/stitch@0.14.0/skills/design/stitch/SKILL.md
 ---
 
 ## 指令總覽
 
-`@google/stitch` CLI 的指令分成兩種：操作資源的動詞，以及畫布、擷取與設定相關的指令。Stitch 文件列出的動詞是 `find`、`get`、`create`、`edit`、`delete`、`generate`、`open`、`url`；0.14.0 另有操作 Canvas 專案的 `add`、`batch-get`、`batch-save`、`copy`、`remove`、`reply`、`resize`、`resolve`、`save`、`set`、`stop`。
+Stitch 文件列出的動詞是 `find`、`get`、`create`、`edit`、`delete`、`generate`、`open`、`url`；0.14.0 另有操作 Canvas 專案的 `add`、`batch-get`、`batch-save`、`copy`、`remove`、`reply`、`resize`、`resolve`、`save`、`set`、`stop`。
 
 「範圍」一欄的三種值：
 
@@ -346,7 +348,7 @@ stitch find insights --workspace <workspace-id> --loop <loop-id>
 
 觸發生成：畫面（`screen`）、變化版本（`variants`）、insight（`insights`）或 solution（`solutions`）。語法：`stitch generate [resource] [flags]`。
 
-0.14.0 在 canvas 開啟時，`screen` 資源標示為舊版，所以 `generate screen` 與 `edit screen` 是舊版指令；`generate variants` 的 `--screen` 也是這種畫面的 ID。`stitch generate screen --new-project` 會回傳 `VALIDATION_ERROR`，不再建立新專案。要在舊版專案繼續產生畫面，有兩種做法：
+0.14.0 在 canvas 開啟時，`screen` 資源標示為舊版；0.14.0 內附的 `/stitch` Skill 把 `generate screen`、`edit screen` 與 `generate variants` 都歸為舊做法，只用在 Canvas 之前建立的專案，或 canvas 關閉時。`stitch generate screen --new-project` 會回傳 `VALIDATION_ERROR`，不再建立新專案。要在舊版專案繼續產生畫面，有兩種做法：
 
 | 做法 | 指令 |
 | --- | --- |

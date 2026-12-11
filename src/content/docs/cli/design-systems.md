@@ -1,12 +1,16 @@
 ---
 title: 同步設計系統
 description: 把 DESIGN.md 綁到 Stitch Canvas 專案，讓產生與修改的畫面都依同一套規則。
-appliesTo: Stitch CLI（2026-11-20）
-caveat: 新畫面會自動用專案目前的設計系統；要把指定的設計系統套到畫布上的舊畫面，用 stitch edit screen 加上 --design-system。
-lastVerified: 2026-11-20
+appliesTo: Stitch CLI（@google/stitch 0.14.0，2026-12-11）
+caveat: Stitch CLI 0.14.0 起，Canvas 專案用 stitch save file 同步 DESIGN.md；stitch edit screen --design-system 只用在舊專案。
+lastVerified: 2026-12-11
 sources:
   - title: Stitch Docs：Sync Design Systems
     url: https://stitch.google.com/docs/cli/design-systems/
+  - title: "@google/stitch 0.14.0：CHANGELOG"
+    url: https://unpkg.com/@google/stitch@0.14.0/CHANGELOG.md
+  - title: "@google/stitch 0.14.0：stitch Skill（SKILL.md）"
+    url: https://unpkg.com/@google/stitch@0.14.0/skills/design/stitch/SKILL.md
 ---
 
 ## 為什麼要綁 DESIGN.md
@@ -77,3 +81,14 @@ stitch upload design DESIGN.md
 stitch find design-systems
 stitch edit screen <screen-id> --design-system <design-system-id>
 ```
+
+## 和已發布套件的差異
+
+`@google/stitch` 0.14.0 於 2026-12-08 發布，2026-12-11 是 npm 的 `latest` 版本。它預設開啟 Canvas 專案（`stitch status --json` 的 `experiments.canvas`）。
+
+| 項目 | Stitch 文件 | `@google/stitch` 0.14.0 |
+| --- | --- | --- |
+| 推送改過的 `DESIGN.md` | `stitch upload design` | Canvas 專案用 `stitch save file DESIGN.md --file ./DESIGN.md`；`stitch upload design` 仍在 |
+| `stitch edit screen --design-system` | 把設計系統套用到既有畫面 | 開啟 Canvas 時是舊做法，只用在 Canvas 之前建立的專案 |
+
+Canvas 專案裡，`DESIGN.md` 和 HTML 畫面、素材一樣是專案檔案，用 `file` 這組指令讀寫（[CLI 指令參考](/cli/reference/commands/)）。
