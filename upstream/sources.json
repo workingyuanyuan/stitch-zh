@@ -9,5 +9,9 @@
 		"/docs/learn/edit-theme.md": "Holds only \"Coming soon\" (2026-11-20).",
 		"/docs/learn/prototypes.md": "Holds only \"Coming soon\" (2026-11-20).",
 		"/docs/design-md/format.md": "A redirect to design-md/specification (2026-11-20)."
+	},
+	"noDoc": {
+		"learn/stitch-agent": "No page in the official docs (2026-12-11). Written from the Stitch web app as read on 2026-12-11 and the Google Blog post of 2026-05-19; not watched by pnpm upstream.",
+		"learn/rapid": "No page in the official docs (2026-12-11). Written from the Stitch Rapid web app as read on 2026-12-11 and the Google Blog post of 2026-11-11; not watched by pnpm upstream."
 	}
 }

@@ -6,7 +6,7 @@
 // import lines, some code blocks inside tabs and every `<placeholder>` outside a code
 // fence are missing from them. The rendered page has them. Write a page from this text.
 // scripts/upstream.mjs fingerprints the same rendered articles for the drift check.
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import TurndownService from 'turndown';
@@ -36,7 +36,8 @@ turndown.addRule('table-row', {
 });
 turndown.remove(['script', 'style', 'svg', 'button']);
 
-for (const id of SECTIONS.flatMap(sectionPages)) {
+const { noDoc = {} } = JSON.parse(readFileSync(new URL('../upstream/sources.json', import.meta.url), 'utf8'));
+for (const id of SECTIONS.flatMap(sectionPages).filter((id) => !(id in noDoc))) {
 	const article = await renderedArticle(id);
 	if (article === null) throw new Error(`${id}: HTTP 404`);
 	const file = join(OUT, id + '.md');

@@ -16,6 +16,13 @@ What the official docs and the published packages allow, how they are read, and 
 - `cache/upstream/`, `cache/upstream-html/` and `cache/packages/` hold source text for reading. They are not committed.
 - The official CLI, SDK and DESIGN.md repositories (`google-labs-code/stitch-sdk`, `stitch-skills`, `design.md`) are Apache-2.0. That licence covers those repositories, not the docs site.
 
+## The web app and Google Blog (the `noDoc` pages)
+
+- `learn/stitch-agent` and `learn/rapid` have no official docs page. Their facts come from the Stitch web app (`https://stitch.google.com/`, `https://stitch.google.com/rapid`) and two Google Blog posts (`stitch-updates`, 2026-05-19; `gemini-decisions-api`, 2026-11-11).
+- `stitch.google.com/robots.txt` allows everything but `/settings`; `blog.google/robots.txt` disallows only search URLs. Neither sends a `Content-Signal`. The Google Blog falls under the Google Terms of Service and carries no licence for its text, so its sentences, images and videos are not reused.
+- The app needs a Google sign-in, and `/rapid` redirects to it. It was read on 2026-12-11 in a signed-in spare account's browser: interface labels, menus, the What's new panel, and one test prompt written for this site. Its screenshots are not used. The app serves its pages in a frame from `https://app-companion-430619.appspot.com/`, the same origin as the docs.
+- Found on 2026-12-11: the home page's mode menu lists `Stitch Agent`, `Speed` (Gemini 3.5 Flash-Lite) and `Balanced` (Gemini 3.8 Flash), while the docs' Design Modes page lists four other modes; the 2026-05-19 post names export to Google Antigravity and publishing with Netlify, and the project `Export` panel lists `AI Studio`, `Figma`, `.zip` and `Code to Clipboard`.
+
 ## The official look, as measured
 
 - Look: after the official docs, by the owner's decision on 2026-11-20. Near-black `#161618` or white ground, nav `#121214` (the sidebar too on a phone), pink accent (`#ffd0ee` dark, `#c4277d` and `#fce4f0` light), title at 4.5rem in weight 500 with a small capital section label above it, a grey subtitle and a hairline before the body, section headings at 1.5rem and 1.25rem. The values were read from the official pages' computed styles; keep them in step when the official look changes.

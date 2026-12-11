@@ -8,14 +8,14 @@ Read before the work: `SOURCES.md` before reading the official docs or writing f
 
 - Original tutorial, not a translation. The official docs and the Stitch terms carry no licence statement, so pages are written in our own words from the facts in the official pages. Do not translate official sentences, do not reuse official prompt examples (write new ones), and do not copy the official screenshots. Short functional strings (interface names, keys, commands, flags, identifiers) are kept as they are.
 - Traditional Chinese only, at the root. There is no English version: English readers have the official site.
-- Scope: the home page and 46 pages, one for every official page with content: Stitch (`learn/`, 6), CLI (13), MCP (3), SDK (12), DESIGN.md (6), Agent Skills (6). `sdk/design-md` is an official page that the official sidebar does not list; it has a page here.
+- Scope: the home page and 46 pages, one for every official page with content: Stitch (`learn/`, 6), CLI (13), MCP (3), SDK (12), DESIGN.md (6), Agent Skills (6). `sdk/design-md` is an official page that the official sidebar does not list; it has a page here. Two more pages have no official page (owner, 2026-12-11): `learn/stitch-agent` and `learn/rapid`, written from the signed-in web app and Google Blog posts, listed under `noDoc` in `upstream/sources.json`.
 - The four large official reference pages (`cli/reference/commands`, `cli/reference/rest-api`, `cli/reference/mcp-tools`, `mcp/reference`) become Chinese lookup tables that link to the official page for the full fields. Keep the tools of the CLI's built-in MCP server apart from the tools of the remote MCP service: the two lists differ.
 - Name and address: `stitch-zh`, `https://yuanaruru.com/stitch-zh/`.
 
 ## Choices under "Decide per site" in `../START.md`
 
 - Languages: one, so there is no translation step and no parity check.
-- Sources: the official docs, and the published packages where a page's subject ships as one. The docs have no licence, so their text is not reused (first decision above) and copies of it are not committed.
+- Sources: the official docs, the published packages where a page's subject ships as one, and for the two `noDoc` pages the Stitch web app and Google Blog (`SOURCES.md`). The docs have no licence, so their text is not reused (first decision above) and copies of it are not committed.
 - Pages are hand-written Markdown. The home page links every page.
 - Look: the look of the official docs (see Skin rules).
 - The owner confirms before a change goes live.

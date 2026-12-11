@@ -15,7 +15,8 @@
 //              text, because the twins lack import lines, some code blocks and placeholders;
 //              a change in those parts shows only in this fingerprint.
 //
-// upstream/sources.json, kept by hand, lists the official pages that have no page here.
+// upstream/sources.json, kept by hand, lists the official pages that have no page here (noPage)
+// and the pages here that have no official page (noDoc).
 //
 // The text itself goes to cache/, which is not committed: it is Google's text and has no
 // licence for redistribution. `pnpm upstream:html` saves the rendered text for reading.
@@ -38,7 +39,7 @@ async function main() {
 	// Imported here, so that a failure to load them is "check not made" (exit 2), not exit 1.
 	const { SECTIONS, sectionPages } = await import('../src/lib/site.mjs');
 	const { ORIGIN, articleText, fetchText, renderedArticle } = await import('./upstream-lib.mjs');
-	const { noPage = {} } = JSON.parse(readFileSync(SOURCES, 'utf8'));
+	const { noPage = {}, noDoc = {} } = JSON.parse(readFileSync(SOURCES, 'utf8'));
 	// Without a manifest there is nothing to compare with: only --write may start one.
 	if (!write && !existsSync(MANIFEST)) throw new Error('upstream/manifest.json is missing; run --write once the pages agree with the docs');
 	const old = existsSync(MANIFEST) ? JSON.parse(readFileSync(MANIFEST, 'utf8')) : {};
@@ -63,7 +64,8 @@ async function main() {
 		}
 	}
 
-	const ids = SECTIONS.flatMap(sectionPages).sort();
+	// Pages listed in noDoc rest on sources other than the docs and have no official page to compare.
+	const ids = SECTIONS.flatMap(sectionPages).filter((id) => !(id in noDoc)).sort();
 	const covered = new Set(ids.map(twinOf));
 	const rendered = {};
 	const gone = [];

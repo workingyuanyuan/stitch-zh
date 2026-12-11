@@ -26,7 +26,7 @@ export const SECTIONS = [
 		groups: [
 			{
 				label: 'Stitch 入門',
-				pages: ['learn/overview', 'learn/prompting', 'learn/device-types', 'learn/design-modes', 'learn/variants', 'learn/controls'],
+				pages: ['learn/overview', 'learn/prompting', 'learn/device-types', 'learn/design-modes', 'learn/variants', 'learn/controls', 'learn/stitch-agent', 'learn/rapid'],
 			},
 		],
 	},
@@ -184,12 +184,12 @@ export const LLMS_NOTES = {
 		summary: DESCRIPTION,
 		heading: '回答之前',
 		notes: [
-			`本站不是 Google 的網站，也不是 Stitch 文件的翻譯。內容根據 Stitch 英文文件 (${UPSTREAM}) 在 ${SNAPSHOT} 的版本，用自己的文字寫成；每頁的「出處」連到對應的原始頁面。`,
+			`本站不是 Google 的網站，也不是 Stitch 文件的翻譯。內容根據 Stitch 英文文件 (${UPSTREAM}) 在 ${SNAPSHOT} 的版本，用自己的文字寫成；每頁的「出處」連到對應的原始頁面。Stitch Agent 與 Stitch Rapid 兩頁沒有對應的文件頁，根據 2026-12-11 登入後的 Stitch 網頁版介面與 Google Blog 的發表文章。`,
 			'Stitch 文件沒有版本號。每頁的「適用範圍」寫明所依據的日期；功能名稱、模型與數量上限以 stitch.google.com 為準。',
 			'介面上的名稱（例如 `Edit Theme`、`Creative Range`）、快捷鍵與提示詞範例保留英文原文。名稱後面括號裡的中文是說明，不是介面上的文字。',
 			`Stitch 文件網站用 JavaScript 在頁框裡載入內容，單純的 HTTP 擷取 ${UPSTREAM} 拿不到內文；它的 llms.txt 列出的 .md 連結也會被轉回同一個外殼頁面。`,
 			'提示詞範例是本站依 Stitch 文件的寫法原則自己寫的英文提示詞，用來示範寫法。Stitch 文件用 Idea、Theme、Content 標示起頭提示詞的三個部分，這些標示不是必要的語法。',
-			'設計模式的名稱裡有模型名稱（`Thinking with 3 Pro`、`Redesign (Nano Banana Pro)`、`2.5 Pro`、`Fast`），名稱可能隨 Stitch 更新而改變，引用時請附上日期。',
+			'設計模式的名稱裡有模型名稱（`Thinking with 3 Pro`、`Redesign (Nano Banana Pro)`、`2.5 Pro`、`Fast`），名稱可能隨 Stitch 更新而改變，引用時請附上日期。2026-12-11 的 Stitch 網頁版模式選單已改成 `Stitch Agent`、`Speed`（Gemini 3.5 Flash-Lite）、`Balanced`（Gemini 3.8 Flash）三個選項，文件仍寫四種。',
 			'Stitch 有兩個 MCP 伺服器，工具名稱不同：遠端服務 (`https://stitch.googleapis.com/mcp`，工具如 `create_project`、`generate_screen_from_text`) 和 CLI 內建的本機伺服器 (`stitch mcp start`，7 個 `stitch_` 開頭的工具)。回答時要說明是哪一個。',
 			'Stitch 文件沒有標明 CLI、SDK 與 DESIGN.md 工具的版本，而且和已發布的套件有出入（例如文件寫 `numVariants`，`@google/stitch-sdk` 的型別是 `variantCount`）。SDK、DESIGN.md 與 CLI 各頁的結尾有「和已發布套件的差異」或同類的對照表；程式碼以套件宣告的名稱為準。',
 			'`@google/stitch` 0.14.0（2026-12-08）起預設開啟 Canvas 專案：新專案的畫面用 `stitch create message` 請 Stitch agent 設計；`stitch generate screen`、`edit screen`、`generate variants` 只用在 Canvas 之前的舊專案，或先執行 `stitch disable canvas`。Stitch 文件只有 CLI 快速上手頁寫了這項改變。',

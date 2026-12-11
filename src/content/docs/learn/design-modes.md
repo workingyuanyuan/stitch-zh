@@ -1,12 +1,14 @@
 ---
 title: 設計模式
 description: 四種設計模式：Thinking with 3 Pro、Redesign (Nano Banana Pro)、2.5 Pro、Fast。
-appliesTo: Stitch 網頁版（2026-11-20）
-caveat: 模式名稱帶有模型版本（Gemini 3 Pro、Nano Banana Pro、Gemini 2.5 Pro），可能隨 Stitch 更新而改變；這四種是 2026-11-20 的模式。
-lastVerified: 2026-11-20
+appliesTo: Stitch 文件（2026-12-11）與 Stitch 網頁版（2026-12-11）
+caveat: 2026-12-11 的 Stitch 網頁版模式選單只有 Stitch Agent、Speed、Balanced，沒有這四種模式；這四種來自 Stitch 文件。
+lastVerified: 2026-12-11
 sources:
   - title: Stitch Docs：Design Modes
     url: https://stitch.google.com/docs/learn/design-modes/
+  - title: Stitch 網頁版（2026-12-11 讀取）
+    url: https://stitch.google.com/
 ---
 
 ## 四種模式
@@ -75,3 +77,13 @@ Light background. Use generous whitespace between sections.
 ```
 
 三行依序是動作（重新設計這個設定頁）、風格（Editorial 版面與襯線字體的大標題）、細節（淺色背景、區塊之間留白充足）。
+
+## 和 Stitch 網頁版的差異
+
+模式名稱帶有模型版本，會隨 Stitch 更新而換。2026-12-11 的 Stitch 文件仍列 `Thinking with 3 Pro` 等四種模式，同一天網頁版首頁提示詞框的模式選單卻是另外三個選項：
+
+| 選項 | 說明 |
+| --- | --- |
+| `Stitch Agent` | 對話式的設計 agent（[Stitch Agent](/learn/stitch-agent/)） |
+| `Speed` | Gemini 3.5 Flash-Lite |
+| `Balanced` | Gemini 3.8 Flash |

@@ -25,6 +25,8 @@ sources:
 | 4 | [設計模式](/learn/design-modes/) | 四種 Design Mode 各適合什麼工作 |
 | 5 | [變化版本（Variations）](/learn/variants/) | 一次產生多個選項，再從中挑選、繼續調整 |
 | 6 | [畫布操作與快捷鍵](/learn/controls/) | 選取、平移、縮放工具與常用快捷鍵 |
+| 7 | [Stitch Agent](/learn/stitch-agent/) | Stitch 的設計 agent，邊做邊把畫面串流到畫布上 |
+| 8 | [Stitch Rapid](/learn/rapid/) | 實驗功能，幾秒內產生可點擊的多畫面線框流程 |
 
 ## CLI
 

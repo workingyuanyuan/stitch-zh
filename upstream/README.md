@@ -22,7 +22,7 @@ The pages were written from the rendered text because the twins lack import line
 
 The date a page was read is in its `appliesTo` and `lastVerified`. Package versions in `appliesTo` (`@google/stitch-sdk 0.3.5 與 0.4.0`) are not watched by this command.
 
-`sources.json` is the only file kept by hand: `noPage` lists the official pages that have no page here on purpose, each with the reason.
+`sources.json` is the only file kept by hand: `noPage` lists the official pages that have no page here on purpose, each with the reason; `noDoc` lists the pages here that have no official page (Stitch Agent, Stitch Rapid), each with the sources it rests on. This command does not watch `noDoc` pages: their sources are the signed-in web app and dated blog posts, so they are read again by hand when Stitch changes.
 
 ## The report
 
