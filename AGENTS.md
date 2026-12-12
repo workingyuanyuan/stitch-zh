@@ -18,7 +18,6 @@ Read before the work: `SOURCES.md` before reading the official docs or writing f
 - Sources: the official docs, the published packages where a page's subject ships as one, and for the two `noDoc` pages the Stitch web app and Google Blog (`SOURCES.md`). The docs have no licence, so their text is not reused (first decision above) and copies of it are not committed.
 - Pages are hand-written Markdown. The home page links every page.
 - Look: the look of the official docs (see Skin rules).
-- The owner confirms before a change goes live.
 - The official docs have no version number and no fixed-version URL. `appliesTo` names the date the official page was read ("Stitch 網頁版（2026-11-20）") and, where a page was checked against a package, the package versions ("Stitch SDK（@google/stitch-sdk 0.3.5 與 0.4.0，2026-11-20）"). `sources` links the live official page, and `upstream/manifest.json` records fingerprints of the official pages from that date.
 - How the site follows its sources (2026-11-22): `pnpm upstream`, also run weekly in a workflow that keeps one issue.
 
