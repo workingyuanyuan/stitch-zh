@@ -2,7 +2,7 @@
 // Replaces starlight-llms-txt, which bundled the default language only and left
 // out each page's caveat, dates and sources.
 
-import { SITE, TITLE, LOCALES, LLMS_NOTES, localeOf, bareId, mdPath, llmsPath, pageRank } from './site.mjs';
+import { SITE, TITLE, LLMS_NOTES, localeOf, bareId, mdPath, pageRank } from './site.mjs';
 import { pageHeader, pageMarkdown } from './page-md.mjs';
 
 /** Home page first, then the reading order of SECTIONS. */
@@ -18,7 +18,7 @@ export function bundlePath(locale, set) {
 
 /**
  * A language's `llms.txt`. What a reader gets wrong without being told comes first,
- * then the bundles and the other languages, then one link per page. A fetch tool that
+ * then the bundles, then one link per page. A fetch tool that
  * returns 5,000 characters must reach everything above the page list.
  */
 export function llmsIndex(entries, locale) {
@@ -30,9 +30,6 @@ export function llmsIndex(entries, locale) {
 		`- [llms-full.txt](${SITE}${bundlePath(locale, 'full')}): ${t.full}`,
 		`- [llms-small.txt](${SITE}${bundlePath(locale, 'small')}): ${t.digest}`,
 		`- [index.json](${SITE}/index.json): ${t.json}`,
-		...LOCALES.filter((other) => other !== locale).map(
-			(other) => `- ${t.otherLanguage} ${other.label}: <${SITE}${llmsPath(other)}>`
-		),
 	];
 	return (
 		[
