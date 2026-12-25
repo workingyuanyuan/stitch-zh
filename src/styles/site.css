@@ -7,7 +7,6 @@
 	--st-font-latin: 'Google Sans', 'Google Sans Text';
 	--st-font-cjk: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei';
 	--sl-font: var(--st-font-latin), var(--st-font-cjk), system-ui, sans-serif;
-	--st-font-display: var(--st-font-latin), var(--st-font-cjk), system-ui, sans-serif;
 	--sl-font-mono: 'Google Sans Code', 'Google Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans TC', monospace;
 	--sl-content-width: 50rem;
 	--sl-nav-height: 4rem;
@@ -336,7 +335,6 @@ site-search button[data-open-modal] {
 }
 #starlight__sidebar details ul li {
 	margin-inline-start: 0;
-	border-inline-start: 0;
 	padding-inline-start: 0;
 }
 #starlight__sidebar details ul a {
@@ -352,7 +350,6 @@ site-search button[data-open-modal] {
 #starlight__sidebar details ul a[aria-current='page'] {
 	background-color: var(--sl-color-accent);
 	color: var(--sl-color-text-invert);
-	font-weight: 500;
 }
 :root[data-theme='light'] #starlight__sidebar details ul a {
 	color: var(--sl-color-gray-2);
@@ -363,10 +360,6 @@ site-search button[data-open-modal] {
 }
 
 /* Table of contents: main entries in bold, sub-entries quiet. */
-starlight-toc h2,
-mobile-starlight-toc .toggle {
-	font-family: var(--st-font-display);
-}
 starlight-toc ul a {
 	color: var(--sl-color-text);
 	font-weight: 600;
@@ -391,7 +384,6 @@ starlight-toc a[aria-current='true'] {
 }
 .sl-markdown-content :is(h2, h3, h4) {
 	color: var(--sl-color-white);
-	font-family: var(--st-font-display);
 	font-weight: 500;
 }
 .sl-markdown-content .sl-heading-wrapper.level-h2 {

@@ -23,7 +23,7 @@
 //     with a paragraph after the answer line; every footnote links a listed source (scripts/check-page-text.mjs).
 // Prose ledger: every unit of the site's own prose has been read against
 //     scripts/prose-rubric.md and is recorded in reviews/prose-ledger.json (scripts/prose-review.mjs).
-// Being found: title, description, canonical, hreflang and sitemap (scripts/check-found.mjs).
+// Being found: title, description, canonical and sitemap (scripts/check-found.mjs).
 //
 // Speed (scripts/check-pool.mjs): the checks that parse a page's HTML run in worker threads, and
 // their result is kept under a hash of the page's files and these scripts, so an unchanged page
@@ -31,7 +31,7 @@
 // index.json, bundles, the reading order) run on every page every time.
 
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
-import { join, relative } from 'node:path';
+import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import { SITE, LOCALES, LLMS_NOTES, SECTIONS, sectionPages, localeOf, htmlPath, mdPath, llmsPath, withBase } from '../src/lib/site.mjs';
@@ -294,19 +294,11 @@ async function main() {
 	}
 
 	// Every HTML file in dist must belong to a known page (or be the 404 page).
-	function htmlFiles(dir) {
-		return readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
-			e.isDirectory()
-				? e.name.startsWith('_') || e.name === 'pagefind'
-					? []
-					: htmlFiles(join(dir, e.name))
-				: e.name.endsWith('.html')
-					? [relative(DIST, join(dir, e.name)).replace(/\\/g, '/')]
-					: []
-		);
-	}
+	const htmlFiles = readdirSync(DIST, { recursive: true })
+		.map((f) => f.replace(/\\/g, '/'))
+		.filter((f) => f.endsWith('.html') && !/(^|\/)(_[^/]*|pagefind)\//.test(f));
 	const expectedHtml = new Set(pages.map((p) => fileOf(p.id)));
-	for (const file of htmlFiles(DIST)) {
+	for (const file of htmlFiles) {
 		if (file !== '404.html' && !expectedHtml.has(file)) fail(file, 'HTML page without a content entry');
 	}
 

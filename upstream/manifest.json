@@ -1,413 +1,310 @@
 {
-	"origin": "https://app-companion-430619.appspot.com",
-	"index": "/docs/llms.txt",
 	"read": "2026-12-11",
 	"pages": {
 		"/docs/blueprints/dashboards.md": {
-			"sha256": "8e877c6f10e2a94c687497d7fdffec461788beefec22d7380cdcc0738a96ede6",
-			"characters": 26
+			"sha256": "8e877c6f10e2a94c687497d7fdffec461788beefec22d7380cdcc0738a96ede6"
 		},
 		"/docs/blueprints/github-landing.md": {
-			"sha256": "81d7b81b437644e9b3aecb5a4092cd0d5c0382c35e6706794dc7c286bf925ac8",
-			"characters": 36
+			"sha256": "81d7b81b437644e9b3aecb5a4092cd0d5c0382c35e6706794dc7c286bf925ac8"
 		},
 		"/docs/build/backend.md": {
-			"sha256": "5d73b501b45821176bd2e1744e67d88042bda515a2743c93a9f46afde6d6e24e",
-			"characters": 23
+			"sha256": "5d73b501b45821176bd2e1744e67d88042bda515a2743c93a9f46afde6d6e24e"
 		},
 		"/docs/build/code.md": {
-			"sha256": "40fa70f52a9319bd6c574b238d235bdec9765e136e141c821fcaec8136cf6268",
-			"characters": 20
+			"sha256": "40fa70f52a9319bd6c574b238d235bdec9765e136e141c821fcaec8136cf6268"
 		},
 		"/docs/build/deploy.md": {
-			"sha256": "eb97ddb49243a7ccf8081e985a0b2b15e05d45451312584a60b7fc105b0b8856",
-			"characters": 22
+			"sha256": "eb97ddb49243a7ccf8081e985a0b2b15e05d45451312584a60b7fc105b0b8856"
 		},
 		"/docs/cli/agent-bridge.md": {
-			"sha256": "8e24674d6abfcf7217b216921c744c9e412fa0a69affa39cbdd6e3b85b334053",
-			"characters": 8743
+			"sha256": "8e24674d6abfcf7217b216921c744c9e412fa0a69affa39cbdd6e3b85b334053"
 		},
 		"/docs/cli/capture-and-upload.md": {
-			"sha256": "2441ced097a1c04b8bd1b8e222ca281ef84f517d233f1c912f9cac5e801037b9",
-			"characters": 4500
+			"sha256": "2441ced097a1c04b8bd1b8e222ca281ef84f517d233f1c912f9cac5e801037b9"
 		},
 		"/docs/cli/codebase-prototyping.md": {
-			"sha256": "ff60b7c5b5409545f53d5db0c68fdd3b1942314f8ebecdcafb7f681793aaf019",
-			"characters": 3282
+			"sha256": "ff60b7c5b5409545f53d5db0c68fdd3b1942314f8ebecdcafb7f681793aaf019"
 		},
 		"/docs/cli/design-review.md": {
-			"sha256": "d863df8ad58f3ebc966dc9f47d5bff4725e0f45e58a8cac4fd67ccc964dff249",
-			"characters": 3130
+			"sha256": "d863df8ad58f3ebc966dc9f47d5bff4725e0f45e58a8cac4fd67ccc964dff249"
 		},
 		"/docs/cli/design-systems.md": {
-			"sha256": "fae731cf34d650a070d3f98f52d4edb806396cff14b42498d4e750e51b2ad818",
-			"characters": 3360
+			"sha256": "fae731cf34d650a070d3f98f52d4edb806396cff14b42498d4e750e51b2ad818"
 		},
 		"/docs/cli/mcp-and-skills.md": {
-			"sha256": "4a42ca03122e18d521d2b13eda44cc1c6c299d2612aa4ab8b11b6aefdbad0102",
-			"characters": 3832
+			"sha256": "4a42ca03122e18d521d2b13eda44cc1c6c299d2612aa4ab8b11b6aefdbad0102"
 		},
 		"/docs/cli/overview.md": {
-			"sha256": "9eac0192b3c202eedcba1ee8ceae30ae5884a1451e3b0cfe614c04d124be4dc8",
-			"characters": 5431
+			"sha256": "9eac0192b3c202eedcba1ee8ceae30ae5884a1451e3b0cfe614c04d124be4dc8"
 		},
 		"/docs/cli/priorities-and-context.md": {
-			"sha256": "a25949d71e75a8d44d8e25314e83366a6e7b17ba7b9c7b36c8d537d68bc286f5",
-			"characters": 4186
+			"sha256": "a25949d71e75a8d44d8e25314e83366a6e7b17ba7b9c7b36c8d537d68bc286f5"
 		},
 		"/docs/cli/reference/commands.md": {
-			"sha256": "3ad2c09f39c2fcdee7086c171af6a58d3aef7b0c8c1e8ae5821580ce9abbb8bc",
-			"characters": 38602
+			"sha256": "3ad2c09f39c2fcdee7086c171af6a58d3aef7b0c8c1e8ae5821580ce9abbb8bc"
 		},
 		"/docs/cli/reference/mcp-tools.md": {
-			"sha256": "00ccd5ba9b31ca94ee52b6ce3d7ee98cafe5c51f21fb1b420e35efd94873b324",
-			"characters": 26164
+			"sha256": "00ccd5ba9b31ca94ee52b6ce3d7ee98cafe5c51f21fb1b420e35efd94873b324"
 		},
 		"/docs/cli/reference/rest-api.md": {
-			"sha256": "874d20768ba01c547c67083e0e8a846f5c559b46b77989c53c4bd97b37899cc2",
-			"characters": 61198
+			"sha256": "874d20768ba01c547c67083e0e8a846f5c559b46b77989c53c4bd97b37899cc2"
 		},
 		"/docs/cli/screens-and-variants.md": {
-			"sha256": "dbff4500459c6e80c74479c122538cceabfde2de35ba15f29ae7d583ca5c215f",
-			"characters": 4204
+			"sha256": "dbff4500459c6e80c74479c122538cceabfde2de35ba15f29ae7d583ca5c215f"
 		},
 		"/docs/cli/workspaces-and-projects.md": {
-			"sha256": "11d2f59c1c9c01d657f4b8a167bce559f75461ce280f895e0880bb79ffc0675b",
-			"characters": 3920
+			"sha256": "11d2f59c1c9c01d657f4b8a167bce559f75461ce280f895e0880bb79ffc0675b"
 		},
 		"/docs/design-md/cli.md": {
-			"sha256": "1f8741e8a28cec90d965c65853927bda800fedf65780f4fbd68fce38b4a7d6d6",
-			"characters": 4237
+			"sha256": "1f8741e8a28cec90d965c65853927bda800fedf65780f4fbd68fce38b4a7d6d6"
 		},
 		"/docs/design-md/format.md": {
-			"sha256": "397220c82c80e49d4673f0997cb1fdd028a1b0a3cb2b9e17e701bb0f3624ecef",
-			"characters": 128
+			"sha256": "397220c82c80e49d4673f0997cb1fdd028a1b0a3cb2b9e17e701bb0f3624ecef"
 		},
 		"/docs/design-md/get-instructions.md": {
-			"sha256": "a4db02568a5f3fe98b972270250ecdd0a7d9b5c50e027bba11ac9a7d13c79b68",
-			"characters": 6405
+			"sha256": "a4db02568a5f3fe98b972270250ecdd0a7d9b5c50e027bba11ac9a7d13c79b68"
 		},
 		"/docs/design-md/linting-rules.md": {
-			"sha256": "f3110c55dd3777fa5010f429b3c26e2d09a5e3047c0d7c0c5bbd52db0877740e",
-			"characters": 5656
+			"sha256": "f3110c55dd3777fa5010f429b3c26e2d09a5e3047c0d7c0c5bbd52db0877740e"
 		},
 		"/docs/design-md/overview.md": {
-			"sha256": "576d06cf8decc7f5f7a4ca330279f270cb4652a8e67ffd59db9d75ae5e08008b",
-			"characters": 4613
+			"sha256": "576d06cf8decc7f5f7a4ca330279f270cb4652a8e67ffd59db9d75ae5e08008b"
 		},
 		"/docs/design-md/specification.md": {
-			"sha256": "14305f4536e54e1d6f7906dc6aa883a9db2bc4d36c21f7bd7d9ed99503c2a21a",
-			"characters": 11016
+			"sha256": "14305f4536e54e1d6f7906dc6aa883a9db2bc4d36c21f7bd7d9ed99503c2a21a"
 		},
 		"/docs/design-md/usage.md": {
-			"sha256": "86d6b019fca572085ca3729e8c0684768d1d8e9562dbf5ecdd06d8d500cc8612",
-			"characters": 1844
+			"sha256": "86d6b019fca572085ca3729e8c0684768d1d8e9562dbf5ecdd06d8d500cc8612"
 		},
 		"/docs/index.md": {
-			"sha256": "312fe35356d907934169f95ecf6cb51860b36f31b12d0f4431ff473163b96abd",
-			"characters": 5665
+			"sha256": "312fe35356d907934169f95ecf6cb51860b36f31b12d0f4431ff473163b96abd"
 		},
 		"/docs/learn/controls.md": {
-			"sha256": "5445cc099352087eba6b7cb31887782d79eb89dff0ae2b40d4bcdf1137af943c",
-			"characters": 6366
+			"sha256": "5445cc099352087eba6b7cb31887782d79eb89dff0ae2b40d4bcdf1137af943c"
 		},
 		"/docs/learn/design-modes.md": {
-			"sha256": "188cb4b443bc84d707d2c4d7dba1589a35f7ab53b7e728ea6f4d3d239abbd598",
-			"characters": 3890
+			"sha256": "188cb4b443bc84d707d2c4d7dba1589a35f7ab53b7e728ea6f4d3d239abbd598"
 		},
 		"/docs/learn/device-types.md": {
-			"sha256": "bbe31961bc4152cd90b5cd8aeab502d58bb0fb8732822408d0dd7b0a0773b3bc",
-			"characters": 4452
+			"sha256": "bbe31961bc4152cd90b5cd8aeab502d58bb0fb8732822408d0dd7b0a0773b3bc"
 		},
 		"/docs/learn/edit-theme.md": {
-			"sha256": "6c2ee52b06ec733d3adc04235f0247572caa30e663ee8e6a01e33b89c1ee392d",
-			"characters": 26
+			"sha256": "6c2ee52b06ec733d3adc04235f0247572caa30e663ee8e6a01e33b89c1ee392d"
 		},
 		"/docs/learn/overview.md": {
-			"sha256": "a3136985f825d96dab97884186ca238ed6b5646135d54ccd3f7f3b8a71ea2ecb",
-			"characters": 5056
+			"sha256": "a3136985f825d96dab97884186ca238ed6b5646135d54ccd3f7f3b8a71ea2ecb"
 		},
 		"/docs/learn/prompting.md": {
-			"sha256": "179318746152ff64103b34105e6c9ce1ee06b2b94144696224a1dfc6297f10ad",
-			"characters": 4162
+			"sha256": "179318746152ff64103b34105e6c9ce1ee06b2b94144696224a1dfc6297f10ad"
 		},
 		"/docs/learn/prototypes.md": {
-			"sha256": "47869803017ce013ef087d0fba3199c351876e411eed4da94a02a4c23a969b6b",
-			"characters": 26
+			"sha256": "47869803017ce013ef087d0fba3199c351876e411eed4da94a02a4c23a969b6b"
 		},
 		"/docs/learn/variants.md": {
-			"sha256": "a95bdf53abf55430d23b25f5e95381b6eb81b8dbd7e931bf4225230e1675e6a6",
-			"characters": 2790
+			"sha256": "a95bdf53abf55430d23b25f5e95381b6eb81b8dbd7e931bf4225230e1675e6a6"
 		},
 		"/docs/mcp/guide.md": {
-			"sha256": "4d628d91ff5be5af3fd24811749b7b3da553cca684c3df9addf23db94e4880d3",
-			"characters": 4477
+			"sha256": "4d628d91ff5be5af3fd24811749b7b3da553cca684c3df9addf23db94e4880d3"
 		},
 		"/docs/mcp/reference.md": {
-			"sha256": "b9d71f5cb3bdd8fb72671cf977c7b81282696a8168d4761f65d217bb903c7fb8",
-			"characters": 27126
+			"sha256": "b9d71f5cb3bdd8fb72671cf977c7b81282696a8168d4761f65d217bb903c7fb8"
 		},
 		"/docs/mcp/setup.md": {
-			"sha256": "9396a1b92a16c53be139d46592c1426647995f273d9999b406a54e4996120008",
-			"characters": 12262
+			"sha256": "9396a1b92a16c53be139d46592c1426647995f273d9999b406a54e4996120008"
 		},
 		"/docs/sdk/agent-workflows.md": {
-			"sha256": "fd1e832caab5821041bec28fdbb0fd6106c4bbf87dd7c821fcbcac00bf1cb05b",
-			"characters": 2822
+			"sha256": "fd1e832caab5821041bec28fdbb0fd6106c4bbf87dd7c821fcbcac00bf1cb05b"
 		},
 		"/docs/sdk/ai-sdk.md": {
-			"sha256": "0706a2a415402273c9239a5d230de720df5c29398e30e1e009f046313f8bd8b4",
-			"characters": 1855
+			"sha256": "0706a2a415402273c9239a5d230de720df5c29398e30e1e009f046313f8bd8b4"
 		},
 		"/docs/sdk/architecture.md": {
-			"sha256": "5b02d1ea9a6266f92e9feda5e9e4767d7d289e35bca521a2fb1bb9ae063b5498",
-			"characters": 3811
+			"sha256": "5b02d1ea9a6266f92e9feda5e9e4767d7d289e35bca521a2fb1bb9ae063b5498"
 		},
 		"/docs/sdk/design-md.md": {
-			"sha256": "b21a29dc185e9b333aba0c5a4db8e2efecca3bf97cbfb6618dd58a75ce521130",
-			"characters": 3403
+			"sha256": "b21a29dc185e9b333aba0c5a4db8e2efecca3bf97cbfb6618dd58a75ce521130"
 		},
 		"/docs/sdk/design-systems.md": {
-			"sha256": "9d1a8b10aaf78b50917f2b8fd27b198db018d8d54076f1a8a718445708b60664",
-			"characters": 3332
+			"sha256": "9d1a8b10aaf78b50917f2b8fd27b198db018d8d54076f1a8a718445708b60664"
 		},
 		"/docs/sdk/download-artifacts.md": {
-			"sha256": "bcad574d106e9bdbbd36984a87d0176a7bf0c225ca14556f1715fa4e4f9214f2",
-			"characters": 1671
+			"sha256": "bcad574d106e9bdbbd36984a87d0176a7bf0c225ca14556f1715fa4e4f9214f2"
 		},
 		"/docs/sdk/edit-screen.md": {
-			"sha256": "71a434d73b50aa0f1bfd66e556db7393540dfb7249131291fcf3daae191cfe76",
-			"characters": 1378
+			"sha256": "71a434d73b50aa0f1bfd66e556db7393540dfb7249131291fcf3daae191cfe76"
 		},
 		"/docs/sdk/extract-themes.md": {
-			"sha256": "40691d30821964d2c2b74c3ac0a6ed67c7f4a24416f9ace1010d9998327a5232",
-			"characters": 2042
+			"sha256": "40691d30821964d2c2b74c3ac0a6ed67c7f4a24416f9ace1010d9998327a5232"
 		},
 		"/docs/sdk/generate-variants.md": {
-			"sha256": "a1a4fff0bfe4ef22586cf5eb56de071f0491f001b54936e46ace8d71f2ae3f54",
-			"characters": 1513
+			"sha256": "a1a4fff0bfe4ef22586cf5eb56de071f0491f001b54936e46ace8d71f2ae3f54"
 		},
 		"/docs/sdk/reference.md": {
-			"sha256": "b0b3fa64b6f685f989d79f7cf09c2229f87f411fc343acce73c01574e3dffd29",
-			"characters": 8315
+			"sha256": "b0b3fa64b6f685f989d79f7cf09c2229f87f411fc343acce73c01574e3dffd29"
 		},
 		"/docs/sdk/tutorial.md": {
-			"sha256": "fd64fe7f899873c24378fad2537934f30ad302219762d086413a1ce3feabb88f",
-			"characters": 3005
+			"sha256": "fd64fe7f899873c24378fad2537934f30ad302219762d086413a1ce3feabb88f"
 		},
 		"/docs/sdk/upload-image.md": {
-			"sha256": "c8153875685aafed7c84d392ec7edbcba56fe1bf88dea0d49afdf4511b1b2a95",
-			"characters": 2748
+			"sha256": "c8153875685aafed7c84d392ec7edbcba56fe1bf88dea0d49afdf4511b1b2a95"
 		},
 		"/docs/skills/build-in-a-loop.md": {
-			"sha256": "6befa84a0af07e46b3ed353a26964c076bf1b25d179ae9d595201d62fc37614a",
-			"characters": 3506
+			"sha256": "6befa84a0af07e46b3ed353a26964c076bf1b25d179ae9d595201d62fc37614a"
 		},
 		"/docs/skills/get-started.md": {
-			"sha256": "d7cf45c06414e82536e3d812d9193426e802f49d49414b0353277cfe43d9978b",
-			"characters": 4070
+			"sha256": "d7cf45c06414e82536e3d812d9193426e802f49d49414b0353277cfe43d9978b"
 		},
 		"/docs/skills/reference.md": {
-			"sha256": "2b7a811b9e87c4da53898595e59f7cd3f725d89fdf2cc0773b374770c634a14b",
-			"characters": 4825
+			"sha256": "2b7a811b9e87c4da53898595e59f7cd3f725d89fdf2cc0773b374770c634a14b"
 		},
 		"/docs/skills/roundtrip.md": {
-			"sha256": "56c7c301bf51768bae77c942986935553fe1d79ebc551d2087ba313fe14464f5",
-			"characters": 4332
+			"sha256": "56c7c301bf51768bae77c942986935553fe1d79ebc551d2087ba313fe14464f5"
 		},
 		"/docs/skills/taste.md": {
-			"sha256": "800a06a61f5e1719a64e37036db91c05a5ed18e42f5b2cfd85e542368830835e",
-			"characters": 4448
+			"sha256": "800a06a61f5e1719a64e37036db91c05a5ed18e42f5b2cfd85e542368830835e"
 		},
 		"/docs/skills/walkthrough-videos.md": {
-			"sha256": "3f607a24cc4264da7e08d34bd4bda009a792b339395da90929a74ad50b75b3bd",
-			"characters": 2854
+			"sha256": "3f607a24cc4264da7e08d34bd4bda009a792b339395da90929a74ad50b75b3bd"
 		}
 	},
 	"rendered": {
 		"cli/agent-bridge": {
-			"sha256": "fa2f763a74338e2fa4746fcfd7c377d0129452dfcb5081f8dd241bc40a8aab7a",
-			"characters": 7357
+			"sha256": "fa2f763a74338e2fa4746fcfd7c377d0129452dfcb5081f8dd241bc40a8aab7a"
 		},
 		"cli/capture-and-upload": {
-			"sha256": "f453e71646a7e152e336516ef66acf3f32e05fa935cb2c9054d37cded15960d7",
-			"characters": 4264
+			"sha256": "f453e71646a7e152e336516ef66acf3f32e05fa935cb2c9054d37cded15960d7"
 		},
 		"cli/codebase-prototyping": {
-			"sha256": "ac2b6e829b0a3e30580fa25951fb5f2bc2ec1d0006f597d9fa2f1d081d3df51c",
-			"characters": 3156
+			"sha256": "ac2b6e829b0a3e30580fa25951fb5f2bc2ec1d0006f597d9fa2f1d081d3df51c"
 		},
 		"cli/design-review": {
-			"sha256": "c31659254eafbd4999a3a5793046697ee9d3eb2a69c0302c2c12c7c2bf050b98",
-			"characters": 2995
+			"sha256": "c31659254eafbd4999a3a5793046697ee9d3eb2a69c0302c2c12c7c2bf050b98"
 		},
 		"cli/design-systems": {
-			"sha256": "7f1f8439b4442799c8fa1dd389574ea77dff67cbf762fcee45b3670dba9234be",
-			"characters": 3265
+			"sha256": "7f1f8439b4442799c8fa1dd389574ea77dff67cbf762fcee45b3670dba9234be"
 		},
 		"cli/mcp-and-skills": {
-			"sha256": "f86d0b95209bea3084c84e1ca4a86ded5a12d6276d80695165c8dd988861bb5f",
-			"characters": 3577
+			"sha256": "f86d0b95209bea3084c84e1ca4a86ded5a12d6276d80695165c8dd988861bb5f"
 		},
 		"cli/overview": {
-			"sha256": "c1e952c9844f070f1bae7171655e15d68243f49c7387a3f886c409abaa72b37d",
-			"characters": 5070
+			"sha256": "c1e952c9844f070f1bae7171655e15d68243f49c7387a3f886c409abaa72b37d"
 		},
 		"cli/priorities-and-context": {
-			"sha256": "7f4f178b71df90f8e5e44060984f1bce44749fb0dedba75c8c13112ebec67890",
-			"characters": 3970
+			"sha256": "7f4f178b71df90f8e5e44060984f1bce44749fb0dedba75c8c13112ebec67890"
 		},
 		"cli/reference/commands": {
-			"sha256": "418fa9cbeb4eb3b6a36d0ab7498b439647ade9f7ddadbd613f6f42bcea55427f",
-			"characters": 31758
+			"sha256": "418fa9cbeb4eb3b6a36d0ab7498b439647ade9f7ddadbd613f6f42bcea55427f"
 		},
 		"cli/reference/mcp-tools": {
-			"sha256": "37330971bbe892040df0737cd8e3edaefdd0b8c1cefcbb8e74fd269fb09ab087",
-			"characters": 21875
+			"sha256": "37330971bbe892040df0737cd8e3edaefdd0b8c1cefcbb8e74fd269fb09ab087"
 		},
 		"cli/reference/rest-api": {
-			"sha256": "aebf1bbc2315ece21e380223ef4be38fd0ef89ce9cc437106c150b355736cbeb",
-			"characters": 47545
+			"sha256": "aebf1bbc2315ece21e380223ef4be38fd0ef89ce9cc437106c150b355736cbeb"
 		},
 		"cli/screens-and-variants": {
-			"sha256": "28431aaf68753bb152c7a7a15e18fd9532fb4caa8752b8a519b7a6c219b402f7",
-			"characters": 3942
+			"sha256": "28431aaf68753bb152c7a7a15e18fd9532fb4caa8752b8a519b7a6c219b402f7"
 		},
 		"cli/workspaces-and-projects": {
-			"sha256": "69494c72ef515c149b2140cc194cb110999565d149b56e879c4e73060f628763",
-			"characters": 3756
+			"sha256": "69494c72ef515c149b2140cc194cb110999565d149b56e879c4e73060f628763"
 		},
 		"design-md/cli": {
-			"sha256": "5b18969a33d5ed32cd923d92010ed7c5e5b5385aa7399cf0d51d488fdb980c94",
-			"characters": 3704
+			"sha256": "5b18969a33d5ed32cd923d92010ed7c5e5b5385aa7399cf0d51d488fdb980c94"
 		},
 		"design-md/get-instructions": {
-			"sha256": "695bfeba1124e340ed8240da00a5366dc385679b150d16d9f282ad1ac6ae595e",
-			"characters": 6096
+			"sha256": "695bfeba1124e340ed8240da00a5366dc385679b150d16d9f282ad1ac6ae595e"
 		},
 		"design-md/linting-rules": {
-			"sha256": "48beb0c62318e338f380c1567feec1fdfd1654ccc047aaed6aea6db13c96af48",
-			"characters": 5197
+			"sha256": "48beb0c62318e338f380c1567feec1fdfd1654ccc047aaed6aea6db13c96af48"
 		},
 		"design-md/overview": {
-			"sha256": "60ea35c0cd2b133e2a071c3c509dc8cff6d34e6ec9b0f28f602585482552017c",
-			"characters": 4242
+			"sha256": "60ea35c0cd2b133e2a071c3c509dc8cff6d34e6ec9b0f28f602585482552017c"
 		},
 		"design-md/specification": {
-			"sha256": "51c5cdecbf59db95e5f771dff1992e1e2163fe7ec22660779095a8e803c11860",
-			"characters": 9889
+			"sha256": "51c5cdecbf59db95e5f771dff1992e1e2163fe7ec22660779095a8e803c11860"
 		},
 		"design-md/usage": {
-			"sha256": "ccfbb497e55a4f69328180fe7a2592dfd47cc4c64cc482ea89c292ea0e8eb78f",
-			"characters": 1802
+			"sha256": "ccfbb497e55a4f69328180fe7a2592dfd47cc4c64cc482ea89c292ea0e8eb78f"
 		},
 		"learn/controls": {
-			"sha256": "bb876e277c6ad8e13405c993a7b9b1c188ac578e78ddcb4fd38169b0599d2e8e",
-			"characters": 5807
+			"sha256": "bb876e277c6ad8e13405c993a7b9b1c188ac578e78ddcb4fd38169b0599d2e8e"
 		},
 		"learn/design-modes": {
-			"sha256": "88bbcca3f6dd2a7621c862dd05fd8fc57f0da0c8f2107178f54e54c4dcd0a562",
-			"characters": 3681
+			"sha256": "88bbcca3f6dd2a7621c862dd05fd8fc57f0da0c8f2107178f54e54c4dcd0a562"
 		},
 		"learn/device-types": {
-			"sha256": "7ae3240fe193f480a8b323ef33d596a5af72e77ddb3c386bb057e572e9dc65b4",
-			"characters": 4183
+			"sha256": "7ae3240fe193f480a8b323ef33d596a5af72e77ddb3c386bb057e572e9dc65b4"
 		},
 		"learn/overview": {
-			"sha256": "8c8973041e867813c6e0cf73473cb9bbd4fd82f65ac77fbe11028018cab38e51",
-			"characters": 4913
+			"sha256": "8c8973041e867813c6e0cf73473cb9bbd4fd82f65ac77fbe11028018cab38e51"
 		},
 		"learn/prompting": {
-			"sha256": "f8974989494cc4f7dcb5a9637269caaa4b4d1bca8a2ec38ced502ffd8f7fee83",
-			"characters": 3757
+			"sha256": "f8974989494cc4f7dcb5a9637269caaa4b4d1bca8a2ec38ced502ffd8f7fee83"
 		},
 		"learn/variants": {
-			"sha256": "322e0dd15f846a86b86306d3ebf5af4e6e516d7d8f4d6c14b590b2741a8d1125",
-			"characters": 2620
+			"sha256": "322e0dd15f846a86b86306d3ebf5af4e6e516d7d8f4d6c14b590b2741a8d1125"
 		},
 		"mcp/guide": {
-			"sha256": "c68d28917bad0a2a2b82680c2c122695870de8181a695f2b66ed22a7861babab",
-			"characters": 4318
+			"sha256": "c68d28917bad0a2a2b82680c2c122695870de8181a695f2b66ed22a7861babab"
 		},
 		"mcp/reference": {
-			"sha256": "0fd0553cd077c25c49ee8793ae23de81bdce302cb02715ac79b3a70cd3563916",
-			"characters": 22299
+			"sha256": "0fd0553cd077c25c49ee8793ae23de81bdce302cb02715ac79b3a70cd3563916"
 		},
 		"mcp/setup": {
-			"sha256": "9b368b774452c27a7e66fdb6a67222007a207cc7eac526bd970ba9b9b2b0dde1",
-			"characters": 11048
+			"sha256": "9b368b774452c27a7e66fdb6a67222007a207cc7eac526bd970ba9b9b2b0dde1"
 		},
 		"sdk/agent-workflows": {
-			"sha256": "3e46f62313bdb94f9b8cf5dcd4b918339ba2200efe99d15cb4e6b590b2aa69a0",
-			"characters": 4090
+			"sha256": "3e46f62313bdb94f9b8cf5dcd4b918339ba2200efe99d15cb4e6b590b2aa69a0"
 		},
 		"sdk/ai-sdk": {
-			"sha256": "44f5f9b1e4a9108e1434f4c0016ed53146ba2d02a8ee0ab429299f2980e1e000",
-			"characters": 1852
+			"sha256": "44f5f9b1e4a9108e1434f4c0016ed53146ba2d02a8ee0ab429299f2980e1e000"
 		},
 		"sdk/architecture": {
-			"sha256": "f744512b56dbca2720fdb8502722eb6e59530c7226b73109d7b0082262048313",
-			"characters": 3633
+			"sha256": "f744512b56dbca2720fdb8502722eb6e59530c7226b73109d7b0082262048313"
 		},
 		"sdk/design-md": {
-			"sha256": "22921f1f639deb47bce4af8a3be825b4f6d73054bb7961e43d66cc88ff10446b",
-			"characters": 3413
+			"sha256": "22921f1f639deb47bce4af8a3be825b4f6d73054bb7961e43d66cc88ff10446b"
 		},
 		"sdk/design-systems": {
-			"sha256": "3443c50af8fbec7068e3caac50926ab2a76d8133999523e9140c37b3a8125705",
-			"characters": 3311
+			"sha256": "3443c50af8fbec7068e3caac50926ab2a76d8133999523e9140c37b3a8125705"
 		},
 		"sdk/download-artifacts": {
-			"sha256": "15c02e0a4a31a830ac4c532bed76cde6e5afb8f011e106eea303fd8732941d9e",
-			"characters": 1703
+			"sha256": "15c02e0a4a31a830ac4c532bed76cde6e5afb8f011e106eea303fd8732941d9e"
 		},
 		"sdk/edit-screen": {
-			"sha256": "85ec2071ac41295fd8d930ef8086317979b36fadc39546521ef0c88f604aa73b",
-			"characters": 1324
+			"sha256": "85ec2071ac41295fd8d930ef8086317979b36fadc39546521ef0c88f604aa73b"
 		},
 		"sdk/extract-themes": {
-			"sha256": "29029ca934447a9051fcd40d57cdf29c567cc53b2676a435bbeaee719650b656",
-			"characters": 1996
+			"sha256": "29029ca934447a9051fcd40d57cdf29c567cc53b2676a435bbeaee719650b656"
 		},
 		"sdk/generate-variants": {
-			"sha256": "a7cb1736b4102bb7b956bb3be95d5806e40d9cf473a831083041a04283c7cc82",
-			"characters": 1399
+			"sha256": "a7cb1736b4102bb7b956bb3be95d5806e40d9cf473a831083041a04283c7cc82"
 		},
 		"sdk/reference": {
-			"sha256": "712664b7bd37e3d196f3ad233aa3359fd36db3f27689c10393ede27c14f3fe6c",
-			"characters": 7590
+			"sha256": "712664b7bd37e3d196f3ad233aa3359fd36db3f27689c10393ede27c14f3fe6c"
 		},
 		"sdk/tutorial": {
-			"sha256": "d6161ca005fb7de0f3b37cc66dd4b20bf59e0f53e082158a4e5d9d3649fd573f",
-			"characters": 2879
+			"sha256": "d6161ca005fb7de0f3b37cc66dd4b20bf59e0f53e082158a4e5d9d3649fd573f"
 		},
 		"sdk/upload-image": {
-			"sha256": "305a94cd13f9ede03eb57f4f3316d3e8f8fb5707350f6ddb48c6bc03513a4fa8",
-			"characters": 2454
+			"sha256": "305a94cd13f9ede03eb57f4f3316d3e8f8fb5707350f6ddb48c6bc03513a4fa8"
 		},
 		"skills/build-in-a-loop": {
-			"sha256": "e6f74d7c0d536ddbba786b701aa9bc35fa3e79a246c50d20300fcb96c42b08dd",
-			"characters": 3292
+			"sha256": "e6f74d7c0d536ddbba786b701aa9bc35fa3e79a246c50d20300fcb96c42b08dd"
 		},
 		"skills/get-started": {
-			"sha256": "ec1d45a357d76851d251a31f0843324519e9513cce4b3d54f489cfb5f9a70927",
-			"characters": 3837
+			"sha256": "ec1d45a357d76851d251a31f0843324519e9513cce4b3d54f489cfb5f9a70927"
 		},
 		"skills/reference": {
-			"sha256": "ef89ed5ab3068f9c51be641097d493ec5e9601f74a58df9349d19da12a323772",
-			"characters": 4689
+			"sha256": "ef89ed5ab3068f9c51be641097d493ec5e9601f74a58df9349d19da12a323772"
 		},
 		"skills/roundtrip": {
-			"sha256": "25578411a3802626b65675ce461cc8eaa4dd07eaecdc30a9022a94c50b6a7380",
-			"characters": 4216
+			"sha256": "25578411a3802626b65675ce461cc8eaa4dd07eaecdc30a9022a94c50b6a7380"
 		},
 		"skills/taste": {
-			"sha256": "7738f38956f83c7041f86ac6b7cdf93b3afce723679b3dd828ea08900bf964c9",
-			"characters": 4229
+			"sha256": "7738f38956f83c7041f86ac6b7cdf93b3afce723679b3dd828ea08900bf964c9"
 		},
 		"skills/walkthrough-videos": {
-			"sha256": "040e96bdb3348368149ad9ea5c7c98857b170925669efe10309e119237e08fd4",
-			"characters": 2700
+			"sha256": "040e96bdb3348368149ad9ea5c7c98857b170925669efe10309e119237e08fd4"
 		}
 	}
 }
