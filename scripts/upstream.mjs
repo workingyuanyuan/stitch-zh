@@ -32,13 +32,13 @@ const SOURCES = join(ROOT, 'upstream/sources.json');
 const CACHE = join(ROOT, 'cache/upstream');
 const write = process.argv.includes('--write');
 
-const fingerprint = (text) => ({ sha256: createHash('sha256').update(text).digest('hex'), characters: text.length });
+const fingerprint = (text) => ({ sha256: createHash('sha256').update(text).digest('hex') });
 const twinOf = (id) => `/docs/${id}.md`;
 
 async function main() {
 	// Imported here, so that a failure to load them is "check not made" (exit 2), not exit 1.
 	const { SECTIONS, sectionPages } = await import('../src/lib/site.mjs');
-	const { ORIGIN, articleText, fetchText, renderedArticle } = await import('./upstream-lib.mjs');
+	const { articleText, fetchText, renderedArticle } = await import('./upstream-lib.mjs');
 	const { noPage = {}, noDoc = {} } = JSON.parse(readFileSync(SOURCES, 'utf8'));
 	// Without a manifest there is nothing to compare with: only --write may start one.
 	if (!write && !existsSync(MANIFEST)) throw new Error('upstream/manifest.json is missing; run --write once the pages agree with the docs');
@@ -104,7 +104,7 @@ async function main() {
 	console.log(`${paths.length} pages in the official llms.txt, ${Object.keys(rendered).length} of ${ids.length} rendered pages read; ${count} differences, ${noteCount} notes.`);
 
 	if (write) {
-		const manifest = { origin: ORIGIN, index: '/docs/llms.txt', read: new Date().toISOString().slice(0, 10), pages, rendered };
+		const manifest = { read: new Date().toISOString().slice(0, 10), pages, rendered };
 		writeFileSync(MANIFEST, JSON.stringify(manifest, null, '\t') + '\n');
 		console.log('manifest and cache updated.');
 		return 0;
