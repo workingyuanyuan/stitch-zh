@@ -201,7 +201,6 @@ export const LLMS_NOTES = {
 		full: '所有頁面合併成一個檔案',
 		digest: '每一頁的答案、注意事項、日期與出處，不含內文',
 		json: '所有頁面的清單，JSON 格式',
-		otherLanguage: '本索引的其他語言',
 		more: '更多',
 	},
 };
@@ -217,7 +216,6 @@ export const LABELS = {
 		unofficial: '非官方',
 		sections: '章節',
 		page: '頁面',
-		otherLanguage: '其他語言',
 		allPages: '所有頁面',
 		home: '首頁',
 		pageList: '所有頁面清單',
