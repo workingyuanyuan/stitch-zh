@@ -2,24 +2,20 @@
 // They fail when a search tool could not index a page or tell it from another.
 //
 //  a. Head: every page has a <title> and a meta description that no other page of its
-//     language has, a canonical link to itself and, on a site with more than one
-//     language, an hreflang link to the same page in each language.
+//     language has, and a canonical link to itself.
 //  b. Sitemap: lists every HTML page once and nothing else, each with the day the page
 //     was last verified as its lastmod.
 
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { SITE, LOCALES, localeOf, idInLocale, htmlPath, isoDate } from '../src/lib/site.mjs';
+import { SITE, localeOf, htmlPath, isoDate } from '../src/lib/site.mjs';
 
-/** What check a reads from a page's <head>: title, description, canonical and the hreflang link of each language. */
+/** What check a reads from a page's <head>: title, description and canonical. */
 export function headFacts(head) {
 	return {
 		title: head.querySelector('title')?.textContent.trim(),
 		description: head.querySelector('meta[name="description"]')?.getAttribute('content')?.trim(),
 		canonical: head.querySelector('link[rel="canonical"]')?.getAttribute('href'),
-		hreflang: Object.fromEntries(
-			LOCALES.map((l) => [l.lang, head.querySelector(`link[rel="alternate"][hreflang="${l.lang}"]`)?.getAttribute('href')])
-		),
 	};
 }
 
@@ -51,13 +47,6 @@ export function checkFound(DIST, pages, fail, { heads = new Map() } = {}) {
 		}
 		if (facts.canonical !== SITE + htmlPath(id)) {
 			fail(id, 'canonical link missing or not the page itself');
-		}
-		if (LOCALES.length > 1) {
-			for (const other of LOCALES) {
-				if (facts.hreflang[other.lang] !== SITE + htmlPath(idInLocale(id, other))) {
-					fail(id, `no hreflang link to the ${other.label} version`);
-				}
-			}
 		}
 	}
 

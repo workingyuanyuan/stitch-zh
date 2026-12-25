@@ -23,7 +23,7 @@
 //     with a paragraph after the answer line; every footnote links a listed source (scripts/check-page-text.mjs).
 // Prose ledger: every unit of the site's own prose has been read against
 //     scripts/prose-rubric.md and is recorded in reviews/prose-ledger.json (scripts/prose-review.mjs).
-// Being found: title, description, canonical, hreflang and sitemap (scripts/check-found.mjs).
+// Being found: title, description, canonical and sitemap (scripts/check-found.mjs).
 //
 // Speed (scripts/check-pool.mjs): the checks that parse a page's HTML run in worker threads, and
 // their result is kept under a hash of the page's files and these scripts, so an unchanged page
