@@ -212,7 +212,6 @@ export const LABELS = {
 		caveat: '注意事項',
 		lastVerified: '最後查證',
 		sources: '出處',
-		markdown: 'Markdown',
 		unofficial: '非官方',
 		sections: '章節',
 		page: '頁面',
