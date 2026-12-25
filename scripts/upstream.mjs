@@ -105,7 +105,6 @@ async function main() {
 
 	if (write) {
 		const manifest = { origin: ORIGIN, index: '/docs/llms.txt', read: new Date().toISOString().slice(0, 10), pages, rendered };
-		mkdirSync(dirname(MANIFEST), { recursive: true });
 		writeFileSync(MANIFEST, JSON.stringify(manifest, null, '\t') + '\n');
 		console.log('manifest and cache updated.');
 		return 0;
